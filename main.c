@@ -141,29 +141,26 @@ int main(int argc, char *argv[]){
     return 0;
 }
 
-void write_json_file(sqlite3 *db){
-    FILE *json_file = fopen("services.json", "w");
+static void write_json(sqlite3 *db, const char *filename, const char *sql, int with_active){
+    FILE *json_file = fopen(filename, "w");
 
     int first = 1;
-    int rc;
 
     if(json_file == NULL){
-        fprintf(stderr, "Error opening or creating services.json!\n");
+        fprintf(stderr, "Error opening or creating %s!\n", filename);
         return;
     }
 
     sqlite3_stmt *stmt;
 
-    const char *sql_search_for_json = "SELECT name, url, logo_path FROM services WHERE is_active = 1;";
-
-    if(sqlite3_prepare_v2(db, sql_search_for_json, -1, &stmt, 0) != SQLITE_OK){
+    if(sqlite3_prepare_v2(db, sql, -1, &stmt, 0) != SQLITE_OK){
         fclose(json_file);
         return;
     }
 
     fprintf(json_file, "[\n");
 
-    while((rc = sqlite3_step(stmt)) == SQLITE_ROW) {
+    while(sqlite3_step(stmt) == SQLITE_ROW) {
         if(!first){
             fprintf(json_file, ",\n");
         }
@@ -178,7 +175,12 @@ void write_json_file(sqlite3 *db){
         fprintf(json_file, "  {\n");
         fprintf(json_file, "    \"name\": \"%s\",\n", name);
         fprintf(json_file, "    \"url\": \"%s\",\n", url);
-        fprintf(json_file, "    \"logo\": \"%s\"\n", logo_str);
+        if(with_active){
+            fprintf(json_file, "    \"logo\": \"%s\",\n", logo_str);
+            fprintf(json_file, "    \"active\": %s\n", sqlite3_column_int(stmt, 3) ? "true" : "false");
+        } else {
+            fprintf(json_file, "    \"logo\": \"%s\"\n", logo_str);
+        }
         fprintf(json_file, "  }");
     }
 
@@ -186,6 +188,16 @@ void write_json_file(sqlite3 *db){
 
     sqlite3_finalize(stmt);
     fclose(json_file);
+}
 
-    printf("services.json has been updated!");
+void write_json_file(sqlite3 *db){
+    // services.json: only the enabled services
+    write_json(db, "services.json",
+        "SELECT name, url, logo_path FROM services WHERE is_active = 1;", 0);
+
+    // catalog.json: every service in the database, so the website can show all of them
+    write_json(db, "catalog.json",
+        "SELECT name, url, logo_path, is_active FROM services ORDER BY name;", 1);
+
+    printf("services.json and catalog.json have been updated!\n");
 }
