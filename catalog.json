@@ -1,0 +1,398 @@
+[
+  {
+    "name": "3sat",
+    "url": "https://www.3sat.de",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/500px-3sat_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "ARD-Mediathek",
+    "url": "https://www.ardmediathek.de",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/ARD_Mediathek_Logo_%282021%29.svg/500px-ARD_Mediathek_Logo_%282021%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Amazon-Music",
+    "url": "https://music.amazon.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Amazon_Music.svg/500px-Amazon_Music.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Amazon-Prime-Video",
+    "url": "https://www.primevideo.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Prime_Video_logo_%282024%29.svg/500px-Prime_Video_logo_%282024%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Apple-Music",
+    "url": "https://music.apple.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Apple_Music_Logo_%282026%29.svg/500px-Apple_Music_Logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Apple-TV+",
+    "url": "https://tv.apple.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Apple_TV_Plus_Logo.svg/500px-Apple_TV_Plus_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Arte",
+    "url": "https://www.arte.tv",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Arte_Logo_2026.svg/500px-Arte_Logo_2026.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Audacy",
+    "url": "https://www.audacy.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Audacy_logo.svg/500px-Audacy_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Bandcamp",
+    "url": "https://bandcamp.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bandcamp-logotype-aqua.svg/500px-Bandcamp-logotype-aqua.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Bilibili",
+    "url": "https://www.bilibili.com",
+    "logo": "https://www.google.com/s2/favicons?domain=www.bilibili.com&sz=256",
+    "active": false
+  },
+  {
+    "name": "Crunchyroll",
+    "url": "https://www.crunchyroll.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Crunchyroll_2024.svg/500px-Crunchyroll_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "CuriosityStream",
+    "url": "https://curiositystream.com",
+    "logo": "https://www.google.com/s2/favicons?domain=curiositystream.com&sz=256",
+    "active": false
+  },
+  {
+    "name": "DAZN",
+    "url": "https://www.dazn.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/500px-DAZN_Logo_Master.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Dailymotion",
+    "url": "https://www.dailymotion.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Dailymotion_logo_2023.svg/500px-Dailymotion_logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Deezer",
+    "url": "https://www.deezer.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Deezer_logo%2C_2023.svg/500px-Deezer_logo%2C_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Disney+",
+    "url": "https://www.disneyplus.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Disney%2B_2024.svg/500px-Disney%2B_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "ESPN+",
+    "url": "https://www.espn.com/espnplus",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/ESPN_Plus.svg/500px-ESPN_Plus.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "F1-TV",
+    "url": "https://f1tv.formula1.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/F1.svg/500px-F1.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Funimation",
+    "url": "https://www.funimation.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Funimation_2016.svg/500px-Funimation_2016.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "HBO-Max",
+    "url": "https://www.max.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/HBO_Max_%282025%29.svg/500px-HBO_Max_%282025%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Hotstar",
+    "url": "https://www.hotstar.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Disney%2B_Hotstar_logo.svg/500px-Disney%2B_Hotstar_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Joyn",
+    "url": "https://www.joyn.de",
+    "logo": "https://www.google.com/s2/favicons?domain=www.joyn.de&sz=256",
+    "active": false
+  },
+  {
+    "name": "Kick",
+    "url": "https://kick.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kick_logo.svg/500px-Kick_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Kodi",
+    "url": "https://kodi.tv",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kodi-side-by-side.svg/500px-Kodi-side-by-side.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "MUBI",
+    "url": "https://mubi.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Mubi_logo.svg/500px-Mubi_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "MX-Player",
+    "url": "https://www.mxplayer.in",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Final_logo_of_app.jpg/500px-Final_logo_of_app.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "NBA-League-Pass",
+    "url": "https://www.nba.com",
+    "logo": "https://www.google.com/s2/favicons?domain=www.nba.com&sz=256",
+    "active": false
+  },
+  {
+    "name": "NFL+",
+    "url": "https://www.nfl.com/plus",
+    "logo": "https://www.google.com/s2/favicons?domain=www.nfl.com&sz=256",
+    "active": false
+  },
+  {
+    "name": "Napster",
+    "url": "https://www.napster.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Napster_logo.svg/500px-Napster_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Nebula",
+    "url": "https://nebula.tv",
+    "logo": "https://www.google.com/s2/favicons?domain=nebula.tv&sz=256",
+    "active": false
+  },
+  {
+    "name": "Netflix",
+    "url": "https://www.netflix.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/500px-Netflix_2015_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "ORF-ON",
+    "url": "https://on.orf.at",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/ORF_logo.svg/500px-ORF_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Odysee",
+    "url": "https://odysee.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Odysee_Icon.svg/500px-Odysee_Icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Pandora",
+    "url": "https://www.pandora.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Pandora_wordmark.svg/500px-Pandora_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Paramount+",
+    "url": "https://www.paramountplus.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Paramount_Plus.svg/500px-Paramount_Plus.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Peacock",
+    "url": "https://www.peacocktv.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/NBCUniversal_Peacock_Logo_%282026%29.svg/500px-NBCUniversal_Peacock_Logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Plex",
+    "url": "https://www.plex.tv",
+    "logo": "https://www.google.com/s2/favicons?domain=www.plex.tv&sz=256",
+    "active": false
+  },
+  {
+    "name": "Pluto-TV",
+    "url": "https://pluto.tv",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2024.svg/500px-Pluto_TV_logo_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "ProSieben",
+    "url": "https://www.prosieben.de",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/ProSieben_Logo_2015.svg/500px-ProSieben_Logo_2015.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Qobuz",
+    "url": "https://www.qobuz.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Qobuz_logo_light.svg/500px-Qobuz_logo_light.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "RTL+",
+    "url": "https://www.rtlplus.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/RTL%2B_Logo_2021.svg/500px-RTL%2B_Logo_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Rakuten-TV",
+    "url": "https://rakuten.tv",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rakuten_TV_logo.svg/500px-Rakuten_TV_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Rumble",
+    "url": "https://rumble.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Rumble_logo_2022.svg/500px-Rumble_logo_2022.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Sat.1",
+    "url": "https://www.sat1.de",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Neues_Sat._1_Logo_transparent.png/500px-Neues_Sat._1_Logo_transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "ServusTV-On",
+    "url": "https://www.servustv.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ServusTV_Logo.svg/500px-ServusTV_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Shudder",
+    "url": "https://www.shudder.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Shudder_2017.svg/500px-Shudder_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Sky-X",
+    "url": "https://skyx.sky.at",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Sky_X_logo.png/500px-Sky_X_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "SoundCloud",
+    "url": "https://soundcloud.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Soundcloud_logo.svg/500px-Soundcloud_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Spotify",
+    "url": "https://www.spotify.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2024_Spotify_Logo.svg/500px-2024_Spotify_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Stremio",
+    "url": "https://www.stremio.com",
+    "logo": "https://www.google.com/s2/favicons?domain=www.stremio.com&sz=256",
+    "active": false
+  },
+  {
+    "name": "Tencent-Video",
+    "url": "https://v.qq.com",
+    "logo": "https://www.google.com/s2/favicons?domain=v.qq.com&sz=256",
+    "active": false
+  },
+  {
+    "name": "Tidal",
+    "url": "https://tidal.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Tidal_%28service%29_logo.svg/500px-Tidal_%28service%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "TuneIn",
+    "url": "https://tunein.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/TuneIn_Logo_2018.svg/500px-TuneIn_Logo_2018.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Twitch",
+    "url": "https://www.twitch.tv",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Twitch_logo_2019.svg/500px-Twitch_logo_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "VOX",
+    "url": "https://www.vox.de",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/VOX_Logo_2013.svg/500px-VOX_Logo_2013.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Vimeo",
+    "url": "https://vimeo.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Vimeo_Logo.svg/500px-Vimeo_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "Voot",
+    "url": "https://www.voot.com",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/89/Voot_website_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "active": false
+  },
+  {
+    "name": "WeTV",
+    "url": "https://wetv.vip",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/WeTV_logo.svg/500px-WeTV_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "YouTube",
+    "url": "https://www.youtube.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/YouTube_2024.svg/500px-YouTube_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "YouTube-Music",
+    "url": "https://music.youtube.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/YouTube_Music_2024.svg/500px-YouTube_Music_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "YouTube-TV",
+    "url": "https://tv.youtube.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/YouTube_TV_logo_2024.svg/500px-YouTube_TV_logo_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "ZDF-Mediathek",
+    "url": "https://www.zdf.de",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ZDF_logo.svg/500px-ZDF_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "ZEE5",
+    "url": "https://www.zee5.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Zee5_Logo_2018-2025.svg/500px-Zee5_Logo_2018-2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "iHeartRadio",
+    "url": "https://www.iheart.com",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/IHeartRadio_logo.svg/500px-IHeartRadio_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "active": false
+  },
+  {
+    "name": "iQIYI",
+    "url": "https://www.iq.com",
+    "logo": "https://www.google.com/s2/favicons?domain=www.iq.com&sz=256",
+    "active": false
+  },
+  {
+    "name": "radio.net",
+    "url": "https://www.radio.net",
+    "logo": "https://www.google.com/s2/favicons?domain=www.radio.net&sz=256",
+    "active": false
+  }
+]
