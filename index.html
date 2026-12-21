@@ -429,8 +429,12 @@
                         for (const s of active)  byName.set(s.name, { ...byName.get(s.name), ...s, active: true });
 
                         this.services = [...byName.values()]
-                            .map(s => ({ ...s, category: categoryOf(s.name) }))
-                            .sort((a, b) => a.name.localeCompare(b.name, 'de'));
+                            .map(s => {
+                                // In media.db stehen Namen mit Bindestrich (z. B. "Amazon-Prime-Video")
+                                const label = s.name.replace(/-/g, ' ');
+                                return { ...s, label, category: categoryOf(label) };
+                            })
+                            .sort((a, b) => a.label.localeCompare(b.label, 'de'));
                     } catch (e) {
                         console.error('services.json konnte nicht geladen werden.', e);
                         this.error = true;
@@ -443,7 +447,7 @@
                     const q = this.query.trim().toLowerCase();
                     return this.services.filter(s =>
                         (this.category === 'Alle' || s.category === this.category) &&
-                        (!q || s.name.toLowerCase().includes(q) || (s.url || '').toLowerCase().includes(q)));
+                        (!q || s.label.toLowerCase().includes(q) || s.name.toLowerCase().includes(q) || (s.url || '').toLowerCase().includes(q)));
                 },
 
                 get categories() {
@@ -596,17 +600,17 @@
                        :style="`animation-delay: ${Math.min(i, 12) * 30}ms`">
                         <div class="logo-box">
                             <template x-if="hasLogo(service)">
-                                <img :src="service.logo" :alt="service.name" loading="lazy"
+                                <img :src="service.logo" :alt="service.label" loading="lazy"
                                      @error="broken[service.name] = true">
                             </template>
                             <template x-if="!hasLogo(service)">
-                                <div class="monogram" :style="`background: ${color(service.name)}`"
-                                     x-text="service.name.charAt(0).toUpperCase()"></div>
+                                <div class="monogram" :style="`background: ${color(service.label)}`"
+                                     x-text="service.label.charAt(0).toUpperCase()"></div>
                             </template>
                         </div>
                         <div class="kachel-footer">
                             <div style="min-width: 0">
-                                <span class="kachel-name" x-text="service.name"></span>
+                                <span class="kachel-name" x-text="service.label"></span>
                                 <span class="kachel-host" x-text="host(service.url)"></span>
                             </div>
                             <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>

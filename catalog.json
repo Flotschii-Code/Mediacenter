@@ -6,31 +6,31 @@
     "active": false
   },
   {
-    "name": "ARD Mediathek",
+    "name": "ARD-Mediathek",
     "url": "https://www.ardmediathek.de",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/ARD_Mediathek_Logo_%282021%29.svg/500px-ARD_Mediathek_Logo_%282021%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
   },
   {
-    "name": "Amazon Music",
+    "name": "Amazon-Music",
     "url": "https://music.amazon.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Amazon_Music.svg/500px-Amazon_Music.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
   },
   {
-    "name": "Amazon Prime Video",
+    "name": "Amazon-Prime-Video",
     "url": "https://www.primevideo.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Prime_Video_logo_%282024%29.svg/500px-Prime_Video_logo_%282024%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
   },
   {
-    "name": "Apple Music",
+    "name": "Apple-Music",
     "url": "https://music.apple.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Apple_Music_Logo_%282026%29.svg/500px-Apple_Music_Logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
   },
   {
-    "name": "Apple TV+",
+    "name": "Apple-TV+",
     "url": "https://tv.apple.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Apple_TV_Plus_Logo.svg/500px-Apple_TV_Plus_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
@@ -102,7 +102,7 @@
     "active": false
   },
   {
-    "name": "F1 TV",
+    "name": "F1-TV",
     "url": "https://f1tv.formula1.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/F1.svg/500px-F1.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
@@ -114,7 +114,7 @@
     "active": false
   },
   {
-    "name": "HBO Max",
+    "name": "HBO-Max",
     "url": "https://www.max.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/HBO_Max_%282025%29.svg/500px-HBO_Max_%282025%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
@@ -150,13 +150,13 @@
     "active": false
   },
   {
-    "name": "MX Player",
+    "name": "MX-Player",
     "url": "https://www.mxplayer.in",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Final_logo_of_app.jpg/500px-Final_logo_of_app.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
   },
   {
-    "name": "NBA League Pass",
+    "name": "NBA-League-Pass",
     "url": "https://www.nba.com",
     "logo": "https://www.google.com/s2/favicons?domain=www.nba.com&sz=256",
     "active": false
@@ -186,7 +186,7 @@
     "active": false
   },
   {
-    "name": "ORF ON",
+    "name": "ORF-ON",
     "url": "https://on.orf.at",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/ORF_logo.svg/500px-ORF_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
@@ -222,7 +222,7 @@
     "active": false
   },
   {
-    "name": "Pluto TV",
+    "name": "Pluto-TV",
     "url": "https://pluto.tv",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2024.svg/500px-Pluto_TV_logo_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
@@ -246,7 +246,7 @@
     "active": false
   },
   {
-    "name": "Rakuten TV",
+    "name": "Rakuten-TV",
     "url": "https://rakuten.tv",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Rakuten_TV_logo.svg/500px-Rakuten_TV_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
@@ -264,7 +264,7 @@
     "active": false
   },
   {
-    "name": "ServusTV On",
+    "name": "ServusTV-On",
     "url": "https://www.servustv.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ServusTV_Logo.svg/500px-ServusTV_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
@@ -276,7 +276,7 @@
     "active": false
   },
   {
-    "name": "Sky X",
+    "name": "Sky-X",
     "url": "https://skyx.sky.at",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Sky_X_logo.png/500px-Sky_X_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
@@ -300,7 +300,7 @@
     "active": false
   },
   {
-    "name": "Tencent Video",
+    "name": "Tencent-Video",
     "url": "https://v.qq.com",
     "logo": "https://www.google.com/s2/favicons?domain=v.qq.com&sz=256",
     "active": false
@@ -354,19 +354,19 @@
     "active": false
   },
   {
-    "name": "YouTube Music",
+    "name": "YouTube-Music",
     "url": "https://music.youtube.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/YouTube_Music_2024.svg/500px-YouTube_Music_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
   },
   {
-    "name": "YouTube TV",
+    "name": "YouTube-TV",
     "url": "https://tv.youtube.com",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/YouTube_TV_logo_2024.svg/500px-YouTube_TV_logo_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
   },
   {
-    "name": "ZDF Mediathek",
+    "name": "ZDF-Mediathek",
     "url": "https://www.zdf.de",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ZDF_logo.svg/500px-ZDF_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "active": false
