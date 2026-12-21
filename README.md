@@ -18,7 +18,7 @@ Mediacenter is a self-hosted website tool designed to help you set up and run a 
 
 ---
 
-## ⚡ Installation & Setupa
+## ⚡ Installation & Setup
 
 ### 1. Clone the repository
 ```bash
